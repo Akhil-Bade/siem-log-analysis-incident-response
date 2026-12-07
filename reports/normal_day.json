@@ -1,0 +1,20 @@
+{
+  "events": 264,
+  "alerts": 0,
+  "by_severity": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 0
+  },
+  "by_rule": {},
+  "top_source_ips": [],
+  "top_users": [],
+  "by_triage_status": {
+    "New": 0,
+    "Investigating": 0,
+    "Resolved": 0,
+    "False Positive": 0
+  },
+  "alerts_detail": []
+}

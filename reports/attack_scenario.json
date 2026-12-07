@@ -1,0 +1,140 @@
+{
+  "events": 180,
+  "alerts": 5,
+  "by_severity": {
+    "Critical": 1,
+    "High": 3,
+    "Medium": 1,
+    "Low": 0
+  },
+  "by_rule": {
+    "BRUTE_FORCE": 1,
+    "ODD_HOUR_LOGIN": 1,
+    "PORT_SCAN": 1,
+    "REPEATED_FAILED_ACROSS_HOSTS": 1,
+    "SUSPICIOUS_OUTBOUND": 1
+  },
+  "top_source_ips": [
+    {
+      "ip": "203.0.113.45",
+      "alerts": 1
+    },
+    {
+      "ip": "198.51.100.23",
+      "alerts": 1
+    },
+    {
+      "ip": "203.0.113.70",
+      "alerts": 1
+    },
+    {
+      "ip": "10.0.0.9",
+      "alerts": 1
+    },
+    {
+      "ip": "10.0.0.6",
+      "alerts": 1
+    }
+  ],
+  "top_users": [
+    {
+      "user": "admin",
+      "alerts": 1
+    },
+    {
+      "user": "deploy",
+      "alerts": 1
+    },
+    {
+      "user": "bob",
+      "alerts": 1
+    }
+  ],
+  "by_triage_status": {
+    "New": 5,
+    "Investigating": 0,
+    "Resolved": 0,
+    "False Positive": 0
+  },
+  "alerts_detail": [
+    {
+      "rule": "BRUTE_FORCE",
+      "severity": "Critical",
+      "title": "Brute-force login attempts from 203.0.113.45",
+      "source_ip": "203.0.113.45",
+      "user": "admin",
+      "host": "web01",
+      "first_seen": "2026-12-07 10:00:00",
+      "last_seen": "2026-12-07 10:08:48",
+      "count": 25,
+      "evidence": [
+        "25 failed logins in 10 minutes",
+        "target user(s): admin"
+      ],
+      "summary": "25 failed logins from 203.0.113.45 between 2026-12-07 10:00:00 and 2026-12-07 10:08:48."
+    },
+    {
+      "rule": "PORT_SCAN",
+      "severity": "High",
+      "title": "Port scan from 198.51.100.23",
+      "source_ip": "198.51.100.23",
+      "user": "",
+      "host": "fw01",
+      "first_seen": "2026-12-07 10:20:00",
+      "last_seen": "2026-12-07 10:23:44",
+      "count": 15,
+      "evidence": [
+        "15 distinct destination ports in 5 minutes",
+        "target host(s): 10.0.0.8"
+      ],
+      "summary": "198.51.100.23 probed 15 distinct ports between 2026-12-07 10:20:00 and 2026-12-07 10:23:44."
+    },
+    {
+      "rule": "REPEATED_FAILED_ACROSS_HOSTS",
+      "severity": "High",
+      "title": "User deploy failed logins on 3 hosts",
+      "source_ip": "203.0.113.70",
+      "user": "deploy",
+      "host": "",
+      "first_seen": "2026-12-07 10:40:00",
+      "last_seen": "2026-12-07 10:46:40",
+      "count": 9,
+      "evidence": [
+        "9 failed logins across 3 hosts in 10 minutes",
+        "source IP(s): 203.0.113.70, 203.0.113.71, 203.0.113.72"
+      ],
+      "summary": "User deploy failed to log in on 3 hosts between 2026-12-07 10:40:00 and 2026-12-07 10:46:40."
+    },
+    {
+      "rule": "SUSPICIOUS_OUTBOUND",
+      "severity": "High",
+      "title": "Suspicious outbound connection 10.0.0.9 -> 203.0.113.99:4444",
+      "source_ip": "10.0.0.9",
+      "user": "",
+      "host": "fw01",
+      "first_seen": "2026-12-07 10:30:00",
+      "last_seen": "2026-12-07 10:31:00",
+      "count": 6,
+      "evidence": [
+        "known-bad destination",
+        "6 connection(s) observed"
+      ],
+      "summary": "10.0.0.9 connected to 203.0.113.99:4444 (known-bad destination)."
+    },
+    {
+      "rule": "ODD_HOUR_LOGIN",
+      "severity": "Medium",
+      "title": "Odd-hour login by bob from 10.0.0.6",
+      "source_ip": "10.0.0.6",
+      "user": "bob",
+      "host": "web01",
+      "first_seen": "2026-12-07 02:14:00",
+      "last_seen": "2026-12-07 02:14:00",
+      "count": 1,
+      "evidence": [
+        "1 successful login(s) between 00:00 and 05:00"
+      ],
+      "summary": "User bob logged in successfully from 10.0.0.6 at 2026-12-07 02:14:00 (odd hours)."
+    }
+  ]
+}

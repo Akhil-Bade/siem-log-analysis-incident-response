@@ -1,0 +1,213 @@
+2026-12-07 03:30:00 web02 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 09:00:57 fw01 firewall: ALLOW TCP 10.0.0.7:43933 -> 93.184.216.34:53
+2026-12-07 09:02:03 fw01 firewall: ALLOW TCP 10.0.0.5:43514 -> 142.250.80.46:53
+2026-12-07 09:06:24 web02 httpd: 10.0.0.7 GET /api/status 200 2048
+2026-12-07 09:08:22 db01 httpd: 10.0.0.5 GET /profile 200 2048
+2026-12-07 09:09:11 web02 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 09:10:38 db01 httpd: 10.0.0.7 GET /dashboard 200 2048
+2026-12-07 09:12:54 web02 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 09:15:13 web02 httpd: 10.0.0.5 GET /home 200 2048
+2026-12-07 09:18:37 db01 httpd: 10.0.0.7 GET /api/status 200 2048
+2026-12-07 09:21:24 db01 httpd: 10.0.0.5 GET /search 200 2048
+2026-12-07 09:25:31 web01 httpd: 10.0.0.6 GET /search 200 2048
+2026-12-07 09:26:44 web01 httpd: 10.0.0.6 GET /search 200 2048
+2026-12-07 09:27:30 web01 endpoint: process code.exe started by bob parent=explorer.exe
+2026-12-07 09:29:42 web01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 09:32:11 web02 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 09:32:50 web02 httpd: 10.0.0.6 GET /search 200 2048
+2026-12-07 09:33:08 db01 httpd: 10.0.0.7 GET /api/status 200 2048
+2026-12-07 09:35:06 web01 endpoint: process chrome.exe started by alice parent=explorer.exe
+2026-12-07 09:37:33 web02 httpd: 10.0.0.5 GET /dashboard 200 2048
+2026-12-07 09:41:54 db01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 09:44:00 web02 httpd: 10.0.0.6 GET /search 200 2048
+2026-12-07 09:45:54 web02 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 09:46:08 fw01 firewall: ALLOW TCP 10.0.0.8:49238 -> 151.101.1.140:443
+2026-12-07 09:46:54 fw01 firewall: ALLOW TCP 10.0.0.6:48675 -> 142.250.80.46:53
+2026-12-07 09:46:56 web02 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 09:49:32 fw01 firewall: ALLOW TCP 10.0.0.8:44056 -> 93.184.216.34:53
+2026-12-07 09:49:37 web01 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 09:50:12 fw01 firewall: ALLOW TCP 10.0.0.5:48263 -> 93.184.216.34:80
+2026-12-07 09:50:34 web01 httpd: 10.0.0.7 GET /api/status 200 2048
+2026-12-07 09:59:33 web01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 10:04:28 fw01 firewall: ALLOW TCP 10.0.0.8:44980 -> 142.250.80.46:80
+2026-12-07 10:05:23 db01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 10:06:27 web01 httpd: 10.0.0.8 GET /home 200 2048
+2026-12-07 10:09:22 web01 httpd: 10.0.0.5 GET /api/status 200 2048
+2026-12-07 10:12:28 web01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 10:12:41 web01 httpd: 10.0.0.7 GET /api/status 200 2048
+2026-12-07 10:14:46 db01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 10:14:57 fw01 firewall: ALLOW TCP 10.0.0.8:43084 -> 142.250.80.46:80
+2026-12-07 10:22:25 web01 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 10:22:36 web02 httpd: 10.0.0.5 GET /dashboard 200 2048
+2026-12-07 10:22:55 fw01 firewall: ALLOW TCP 10.0.0.5:59941 -> 93.184.216.34:443
+2026-12-07 10:25:08 web01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 10:28:10 web01 endpoint: process code.exe started by alice parent=explorer.exe
+2026-12-07 10:28:54 fw01 firewall: ALLOW TCP 10.0.0.6:56895 -> 142.250.80.46:80
+2026-12-07 10:34:07 web02 httpd: 10.0.0.6 GET /dashboard 200 2048
+2026-12-07 10:39:35 web02 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 10:44:08 db01 endpoint: process code.exe started by bob parent=explorer.exe
+2026-12-07 10:44:28 fw01 firewall: ALLOW TCP 10.0.0.7:56636 -> 142.250.80.46:53
+2026-12-07 10:45:04 web01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 10:45:25 fw01 firewall: ALLOW TCP 10.0.0.7:55549 -> 93.184.216.34:53
+2026-12-07 10:48:10 fw01 firewall: ALLOW TCP 10.0.0.5:56543 -> 93.184.216.34:443
+2026-12-07 10:48:49 web01 endpoint: process chrome.exe started by carol parent=explorer.exe
+2026-12-07 10:51:06 web01 endpoint: process outlook.exe started by alice parent=explorer.exe
+2026-12-07 10:51:36 db01 endpoint: process code.exe started by dave parent=explorer.exe
+2026-12-07 10:52:28 db01 httpd: 10.0.0.8 GET /search 200 2048
+2026-12-07 10:53:31 db01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 10:54:00 web01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 10:54:35 web01 httpd: 10.0.0.6 GET /profile 200 2048
+2026-12-07 10:59:47 web01 sshd[2141]: Failed password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 11:00:00 web01 sshd[2141]: Failed password for alice from 203.0.113.60 port 50586 ssh2
+2026-12-07 11:00:24 web01 httpd: 10.0.0.5 GET /search 200 2048
+2026-12-07 11:00:44 db01 endpoint: process outlook.exe started by alice parent=explorer.exe
+2026-12-07 11:00:45 web01 sshd[2141]: Failed password for alice from 203.0.113.60 port 50586 ssh2
+2026-12-07 11:00:56 web02 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 11:01:30 web01 sshd[2141]: Failed password for alice from 203.0.113.60 port 50586 ssh2
+2026-12-07 11:01:57 web02 endpoint: process chrome.exe started by dave parent=explorer.exe
+2026-12-07 11:02:15 web01 sshd[2141]: Failed password for alice from 203.0.113.60 port 50586 ssh2
+2026-12-07 11:03:00 web01 sshd[2141]: Failed password for alice from 203.0.113.60 port 50586 ssh2
+2026-12-07 11:03:45 web01 sshd[2141]: Failed password for alice from 203.0.113.60 port 50586 ssh2
+2026-12-07 11:05:22 fw01 firewall: ALLOW TCP 10.0.0.7:44578 -> 142.250.80.46:80
+2026-12-07 11:08:12 web01 endpoint: process code.exe started by bob parent=explorer.exe
+2026-12-07 11:08:13 fw01 firewall: ALLOW TCP 10.0.0.6:55084 -> 142.250.80.46:80
+2026-12-07 11:10:20 web02 httpd: 10.0.0.7 GET /api/status 200 2048
+2026-12-07 11:15:13 web02 endpoint: process outlook.exe started by dave parent=explorer.exe
+2026-12-07 11:18:41 db01 httpd: 10.0.0.7 GET /dashboard 200 2048
+2026-12-07 11:20:00 fw01 firewall: ALLOW TCP 10.0.0.11:51234 -> 198.51.100.77:6667
+2026-12-07 11:20:00 host01 endpoint: outbound connection from 10.0.0.11 to 198.51.100.77:6667 by cmd.exe
+2026-12-07 11:21:05 fw01 firewall: ALLOW TCP 10.0.0.6:53526 -> 142.250.80.46:80
+2026-12-07 11:25:07 db01 httpd: 10.0.0.8 GET /search 200 2048
+2026-12-07 11:26:55 web01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 11:27:44 web01 endpoint: process chrome.exe started by carol parent=explorer.exe
+2026-12-07 11:32:09 fw01 firewall: ALLOW TCP 10.0.0.7:47941 -> 142.250.80.46:53
+2026-12-07 11:32:48 web02 httpd: 10.0.0.5 GET /dashboard 200 2048
+2026-12-07 11:33:52 fw01 firewall: ALLOW TCP 10.0.0.7:48525 -> 142.250.80.46:53
+2026-12-07 11:35:11 fw01 firewall: ALLOW TCP 10.0.0.6:56809 -> 151.101.1.140:80
+2026-12-07 11:35:25 db01 httpd: 10.0.0.8 GET /api/status 200 2048
+2026-12-07 11:38:09 fw01 firewall: ALLOW TCP 10.0.0.8:54727 -> 142.250.80.46:80
+2026-12-07 11:39:59 db01 httpd: 10.0.0.6 GET /home 200 2048
+2026-12-07 11:46:09 web01 httpd: 10.0.0.6 GET /home 200 2048
+2026-12-07 11:46:34 web02 httpd: 10.0.0.6 GET /profile 200 2048
+2026-12-07 11:48:28 web01 httpd: 10.0.0.6 GET /profile 200 2048
+2026-12-07 11:49:03 web02 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 11:56:51 fw01 firewall: ALLOW TCP 10.0.0.6:42373 -> 151.101.1.140:443
+2026-12-07 11:59:38 web01 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 12:00:02 fw01 firewall: ALLOW TCP 10.0.0.6:46394 -> 93.184.216.34:80
+2026-12-07 12:01:46 web02 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 12:02:56 fw01 firewall: ALLOW TCP 10.0.0.5:50370 -> 142.250.80.46:80
+2026-12-07 12:03:08 web01 httpd: 10.0.0.8 GET /home 200 2048
+2026-12-07 12:05:45 db01 httpd: 10.0.0.7 GET /api/status 200 2048
+2026-12-07 12:09:43 web02 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 12:14:07 db01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 12:14:15 db01 httpd: 10.0.0.6 GET /home 200 2048
+2026-12-07 12:16:41 db01 httpd: 10.0.0.6 GET /profile 200 2048
+2026-12-07 12:17:33 db01 httpd: 10.0.0.6 GET /dashboard 200 2048
+2026-12-07 12:19:42 db01 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 12:23:22 fw01 firewall: ALLOW TCP 10.0.0.5:58493 -> 93.184.216.34:53
+2026-12-07 12:29:54 db01 httpd: 10.0.0.7 GET /home 200 2048
+2026-12-07 12:32:11 web02 endpoint: process outlook.exe started by bob parent=explorer.exe
+2026-12-07 12:32:43 db01 endpoint: process chrome.exe started by carol parent=explorer.exe
+2026-12-07 12:33:04 web02 endpoint: process outlook.exe started by alice parent=explorer.exe
+2026-12-07 12:33:49 web02 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 12:35:13 web01 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 12:41:42 db01 endpoint: process code.exe started by bob parent=explorer.exe
+2026-12-07 12:44:21 fw01 firewall: ALLOW TCP 10.0.0.6:41332 -> 142.250.80.46:443
+2026-12-07 12:46:48 db01 endpoint: process chrome.exe started by carol parent=explorer.exe
+2026-12-07 12:47:17 web02 httpd: 10.0.0.7 GET /search 200 2048
+2026-12-07 12:48:09 db01 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 12:48:48 db01 httpd: 10.0.0.7 GET /profile 200 2048
+2026-12-07 12:48:50 web01 endpoint: process outlook.exe started by bob parent=explorer.exe
+2026-12-07 12:48:54 db01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 12:50:04 web02 httpd: 10.0.0.6 GET /search 200 2048
+2026-12-07 12:52:12 db01 httpd: 10.0.0.8 GET /dashboard 200 2048
+2026-12-07 12:55:50 web01 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 13:01:27 fw01 firewall: ALLOW TCP 10.0.0.7:54035 -> 93.184.216.34:443
+2026-12-07 13:01:37 web01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 13:06:13 db01 endpoint: process outlook.exe started by bob parent=explorer.exe
+2026-12-07 13:09:33 db01 endpoint: process code.exe started by alice parent=explorer.exe
+2026-12-07 13:10:13 db01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 13:13:26 web01 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 13:14:16 web02 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 13:14:21 web02 endpoint: process outlook.exe started by dave parent=explorer.exe
+2026-12-07 13:14:26 web01 endpoint: process code.exe started by dave parent=explorer.exe
+2026-12-07 13:15:22 fw01 firewall: ALLOW TCP 10.0.0.5:52406 -> 142.250.80.46:80
+2026-12-07 13:18:34 web02 httpd: 10.0.0.6 GET /api/status 200 2048
+2026-12-07 13:19:52 web02 sshd[2141]: Failed password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 13:22:58 web01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 13:23:27 web02 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 13:27:23 db01 httpd: 10.0.0.7 GET /api/status 200 2048
+2026-12-07 13:28:31 web02 httpd: 10.0.0.8 GET /profile 200 2048
+2026-12-07 13:30:07 web01 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 13:30:42 fw01 firewall: ALLOW TCP 10.0.0.6:46354 -> 93.184.216.34:80
+2026-12-07 13:32:08 web01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 13:36:43 db01 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 13:37:31 db01 endpoint: process code.exe started by dave parent=explorer.exe
+2026-12-07 13:40:50 web01 endpoint: process chrome.exe started by dave parent=explorer.exe
+2026-12-07 13:45:44 db01 endpoint: process chrome.exe started by carol parent=explorer.exe
+2026-12-07 13:46:24 web02 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 13:46:49 fw01 firewall: ALLOW TCP 10.0.0.8:49435 -> 151.101.1.140:443
+2026-12-07 13:47:45 web01 endpoint: process outlook.exe started by bob parent=explorer.exe
+2026-12-07 13:50:14 web02 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 14:03:34 web02 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 14:03:54 fw01 firewall: ALLOW TCP 10.0.0.5:57390 -> 151.101.1.140:80
+2026-12-07 14:05:01 db01 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 14:06:27 web02 httpd: 10.0.0.6 GET /search 200 2048
+2026-12-07 14:18:58 web01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 14:20:28 web02 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 14:24:50 web02 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 14:28:04 web01 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 14:31:01 db01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 14:40:34 db01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 14:42:39 db01 httpd: 10.0.0.5 GET /dashboard 200 2048
+2026-12-07 14:47:29 fw01 firewall: ALLOW TCP 10.0.0.8:43258 -> 93.184.216.34:80
+2026-12-07 14:52:31 web01 httpd: 10.0.0.7 GET /home 200 2048
+2026-12-07 14:54:47 web01 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 14:58:16 web01 httpd: 10.0.0.6 GET /dashboard 200 2048
+2026-12-07 14:59:31 db01 httpd: 10.0.0.8 GET /api/status 200 2048
+2026-12-07 14:59:38 web01 httpd: 10.0.0.6 GET /home 200 2048
+2026-12-07 15:04:27 web02 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 15:05:37 web01 endpoint: process chrome.exe started by carol parent=explorer.exe
+2026-12-07 15:07:00 db01 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 15:12:30 fw01 firewall: ALLOW TCP 10.0.0.5:54985 -> 93.184.216.34:53
+2026-12-07 15:17:06 web02 endpoint: process code.exe started by alice parent=explorer.exe
+2026-12-07 15:18:12 fw01 firewall: ALLOW TCP 10.0.0.7:51453 -> 142.250.80.46:443
+2026-12-07 15:18:17 web01 httpd: 10.0.0.7 GET /profile 200 2048
+2026-12-07 15:31:05 web01 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 15:36:41 fw01 firewall: ALLOW TCP 10.0.0.5:44562 -> 142.250.80.46:443
+2026-12-07 15:39:13 fw01 firewall: ALLOW TCP 10.0.0.5:55474 -> 142.250.80.46:443
+2026-12-07 15:40:09 web01 endpoint: process outlook.exe started by alice parent=explorer.exe
+2026-12-07 15:40:46 fw01 firewall: ALLOW TCP 10.0.0.6:58627 -> 93.184.216.34:53
+2026-12-07 15:44:04 web01 httpd: 10.0.0.6 GET /search 200 2048
+2026-12-07 15:44:37 web02 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 15:44:49 db01 sshd[2141]: Failed password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 15:45:58 db01 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 15:47:19 web02 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 15:48:07 db01 httpd: 10.0.0.5 GET /search 200 2048
+2026-12-07 15:48:13 web02 sshd[2141]: Accepted password for carol from 10.0.0.7 port 50386 ssh2
+2026-12-07 15:50:45 web02 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 15:54:02 db01 endpoint: process code.exe started by carol parent=explorer.exe
+2026-12-07 16:04:16 fw01 firewall: ALLOW TCP 10.0.0.5:47621 -> 151.101.1.140:443
+2026-12-07 16:05:26 fw01 firewall: ALLOW TCP 10.0.0.6:53836 -> 151.101.1.140:80
+2026-12-07 16:08:19 db01 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 16:08:47 fw01 firewall: ALLOW TCP 10.0.0.8:53108 -> 151.101.1.140:53
+2026-12-07 16:09:38 web01 sshd[2141]: Failed password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 16:10:58 fw01 firewall: ALLOW TCP 10.0.0.7:52970 -> 142.250.80.46:80
+2026-12-07 16:11:42 web01 httpd: 10.0.0.5 GET /api/status 200 2048
+2026-12-07 16:13:50 fw01 firewall: ALLOW TCP 10.0.0.6:42682 -> 151.101.1.140:80
+2026-12-07 16:15:44 web02 httpd: 10.0.0.8 GET /dashboard 200 2048
+2026-12-07 16:16:40 web02 endpoint: process outlook.exe started by bob parent=explorer.exe
+2026-12-07 16:16:42 db01 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 16:20:27 fw01 firewall: ALLOW TCP 10.0.0.6:55543 -> 151.101.1.140:80
+2026-12-07 16:27:56 fw01 firewall: ALLOW TCP 10.0.0.7:47581 -> 142.250.80.46:80
+2026-12-07 16:28:55 web01 sshd[2141]: Accepted password for dave from 10.0.0.8 port 50387 ssh2
+2026-12-07 16:31:11 web01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 16:35:50 db01 endpoint: process chrome.exe started by carol parent=explorer.exe
+2026-12-07 16:38:45 web01 httpd: 10.0.0.8 GET /api/status 200 2048
+2026-12-07 16:38:59 web02 endpoint: process outlook.exe started by alice parent=explorer.exe
+2026-12-07 16:41:43 db01 httpd: 10.0.0.7 GET /profile 200 2048
+2026-12-07 16:43:37 web02 httpd: 10.0.0.8 GET /search 200 2048
+2026-12-07 16:45:59 db01 endpoint: process code.exe started by bob parent=explorer.exe
+2026-12-07 16:46:32 web02 sshd[2141]: Accepted password for alice from 10.0.0.5 port 50384 ssh2
+2026-12-07 16:47:36 web01 sshd[2141]: Accepted password for bob from 10.0.0.6 port 50385 ssh2
+2026-12-07 16:57:30 db01 httpd: 10.0.0.6 GET /search 200 2048

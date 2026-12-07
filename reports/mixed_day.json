@@ -1,0 +1,94 @@
+{
+  "events": 213,
+  "alerts": 3,
+  "by_severity": {
+    "Critical": 0,
+    "High": 2,
+    "Medium": 1,
+    "Low": 0
+  },
+  "by_rule": {
+    "BRUTE_FORCE": 1,
+    "ODD_HOUR_LOGIN": 1,
+    "SUSPICIOUS_OUTBOUND": 1
+  },
+  "top_source_ips": [
+    {
+      "ip": "203.0.113.60",
+      "alerts": 1
+    },
+    {
+      "ip": "10.0.0.11",
+      "alerts": 1
+    },
+    {
+      "ip": "10.0.0.7",
+      "alerts": 1
+    }
+  ],
+  "top_users": [
+    {
+      "user": "alice",
+      "alerts": 1
+    },
+    {
+      "user": "carol",
+      "alerts": 1
+    }
+  ],
+  "by_triage_status": {
+    "New": 3,
+    "Investigating": 0,
+    "Resolved": 0,
+    "False Positive": 0
+  },
+  "alerts_detail": [
+    {
+      "rule": "BRUTE_FORCE",
+      "severity": "High",
+      "title": "Brute-force login attempts from 203.0.113.60",
+      "source_ip": "203.0.113.60",
+      "user": "alice",
+      "host": "web01",
+      "first_seen": "2026-12-07 11:00:00",
+      "last_seen": "2026-12-07 11:03:45",
+      "count": 6,
+      "evidence": [
+        "6 failed logins in 10 minutes",
+        "target user(s): alice"
+      ],
+      "summary": "6 failed logins from 203.0.113.60 between 2026-12-07 11:00:00 and 2026-12-07 11:03:45."
+    },
+    {
+      "rule": "SUSPICIOUS_OUTBOUND",
+      "severity": "High",
+      "title": "Suspicious outbound connection 10.0.0.11 -> 198.51.100.77:6667",
+      "source_ip": "10.0.0.11",
+      "user": "",
+      "host": "fw01",
+      "first_seen": "2026-12-07 11:20:00",
+      "last_seen": "2026-12-07 11:20:00",
+      "count": 2,
+      "evidence": [
+        "known-bad destination",
+        "2 connection(s) observed"
+      ],
+      "summary": "10.0.0.11 connected to 198.51.100.77:6667 (known-bad destination)."
+    },
+    {
+      "rule": "ODD_HOUR_LOGIN",
+      "severity": "Medium",
+      "title": "Odd-hour login by carol from 10.0.0.7",
+      "source_ip": "10.0.0.7",
+      "user": "carol",
+      "host": "web02",
+      "first_seen": "2026-12-07 03:30:00",
+      "last_seen": "2026-12-07 03:30:00",
+      "count": 1,
+      "evidence": [
+        "1 successful login(s) between 00:00 and 05:00"
+      ],
+      "summary": "User carol logged in successfully from 10.0.0.7 at 2026-12-07 03:30:00 (odd hours)."
+    }
+  ]
+}
