@@ -20,7 +20,7 @@ not do. No real logs, systems or incidents were used.
 - **Project name:** SIEM Log Analysis & Incident Response Lab
 - **Association:** Self-directed portfolio project
 - **Date:** December 2026
-- **Project URL:** https://github.com/Akhil-Bade/siem-log-analysis-incident-response
+- **Project URL:** https://github.com/Akhil-DSec/siem-log-analysis-incident-response
 - **Description:** Python and SQLite SIEM lab: ingests synthetic auth,
   firewall, web and endpoint logs, normalises them into a common event
   format, and runs five detection rules (brute force, port scan,
@@ -75,7 +75,7 @@ detection-engineering, python, sqlite, pytest, cybersecurity
 > three sample datasets, and honest documentation of the limits — all
 > synthetic lab data, no real logs.
 >
-> Repo: https://github.com/Akhil-Bade/siem-log-analysis-incident-response
+> Repo: https://github.com/Akhil-DSec/siem-log-analysis-incident-response
 >
 > Next in the series: a vulnerability assessment and remediation tracker.
 
@@ -84,7 +84,7 @@ detection-engineering, python, sqlite, pytest, cybersecurity
 > Built a SIEM lab in Python + SQLite: synthetic logs in, five detection
 > rules, a triage queue with timelines and playbooks out. 53 tests, 3
 > datasets, and the failures I hit along the way documented in the repo.
-> https://github.com/Akhil-Bade/siem-log-analysis-incident-response
+> https://github.com/Akhil-DSec/siem-log-analysis-incident-response
 
 ## Pre-posting checklist
 
