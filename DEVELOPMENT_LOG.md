@@ -6,7 +6,7 @@ Dates are December 2026. All data is synthetic.
 ## 1. Scaffold and core modules
 
 - Created the project layout, a virtual environment (Python 3.12.3,
-  matplotlib 3.9.2, pytest 8.3.4), and a local git repo as Akhil Reddy Bade.
+  matplotlib 3.9.2, pytest 8.3.4), and a local git repo as Akhil Reddy.
 - Wrote `src/parser.py` first: five regexes for auth, firewall, web and
   endpoint lines, all normalised into one `Event` dataclass. A line that
   matches nothing returns `None` and is counted as skipped, never forced
